@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body>
+Phone:
+<input type="text"
+onblur="alert('Check Phone Number')">
+<br><br>
+<select onchange="fee.innerHTML=this.value">
+<option>100</option>
+<option>200</option>
+</select>
+<p id="fee"></p>
+<button onclick="alert('Submitted')">Submit</button>
+<br><br>
+<img src="event.jpg"
+width="100"
+ondblclick="this.width='200'">
+<br><br>
+
+<textarea onkeyup="count.innerHTML=this.value.length"></textarea>
+<p>Count:<span id="count">0</span></p>
+</body>
+</html>

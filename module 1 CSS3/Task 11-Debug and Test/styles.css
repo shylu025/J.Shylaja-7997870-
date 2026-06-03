@@ -1,0 +1,28 @@
+body{
+    font-family: Arial;
+}
+
+h1{
+    color: blue;
+}
+
+.card{
+    width: 50%;
+    padding: 20px;
+    border: 2px solid black;
+    background-color: lightgray;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    h1{
+        font-size:20px;
+    }
+
+    .card{
+        width:90%;
+    }
+
+}

@@ -1,0 +1,18 @@
+body{
+    background: #f0f0f0 url("C:\Users\Shailaja\Desktop\JavaFSe-Upskilling 2\module 1 CSS3\Task 4-Color & Background Styling\image.png");
+}
+/* Main heading */
+h1{
+    color: #003366;
+}
+/* Event card */
+.eventCard{
+    background: rgba(0, 0, 255, 0.2);
+    padding: 10px;
+}
+/* Section header */
+h2{
+    background: linear-gradient(to right, rgb(129, 62, 105), lightblue);
+    color: white;
+    padding: 10px;
+}

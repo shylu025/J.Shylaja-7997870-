@@ -1,0 +1,9 @@
+.header{
+    color: blue;
+    font-family: Arial;
+}
+.cta-button{
+    background-color: #007BFF;
+    color: white;
+    padding: 10px;
+}

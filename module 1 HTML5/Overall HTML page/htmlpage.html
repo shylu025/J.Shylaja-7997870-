@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Community Event Portal</title>
+<style>
+#welcomeBanner{
+background:blue;
+color:white;
+padding:10px;
+}
+.highlight{
+background:yellow;
+}
+.img{
+border:2px solid black;
+}
+form{
+border:1px solid black;
+padding:10px;
+width:300px;
+}
+</style>
+</head>
+<body onload="event.value=localStorage.getItem('type')"
+onbeforeunload="return 'Form incomplete'">
+<!-- Navigation -->
+<nav>
+<a href="#home">Home</a>
+<a href="#events">Events</a>
+<a href="#contact">Contact</a>
+</nav>
+<!-- Main -->
+<main id="home">
+<div id="welcomeBanner">
+Welcome User
+<span style="color:red;font-weight:bold;">
+Special Offer
+</span>
+</div>
+<p class="highlight">
+Community Events
+</p>
+</main>
+<!-- Gallery -->
+<table>
+<tr>
+<td>
+<img src="event1.jpg"
+class="img">
+<br>Music
+</td>
+<td>
+<img src="event2.jpg"
+class="img">
+<br>Dance
+</td>
+<td>
+<img src="event3.jpg"
+class="img">
+<br>Sports
+</td>
+</tr>
+<tr>
+<td><img src="event4.jpg"
+class="img"></td>
+<td><img src="event5.jpg"
+class="img"></td>
+<td><img src="event6.jpg"
+class="img"></td>
+</tr>
+</table>
+<!-- Form -->
+<form onsubmit="msg.value='Registered'">
+<input type="text"
+placeholder="Name"
+required autofocus>
+<br><br>
+<input type="email"
+placeholder="Email"
+required>
+<br><br>
+<input type="date">
+<br><br>
+<select id="event"
+onchange="
+fee.innerHTML=this.value;
+localStorage.setItem(
+'type',
+this.value)">
+<option>Music</option>
+<option>Dance</option>
+</select>
+<p id="fee"></p>
+<textarea
+onkeyup="count.innerHTML=this.value.length">
+</textarea>
+<p>
+Count:
+<span id="count">0</span>
+</p>
+<input type="text"
+placeholder="Phone"
+onblur="alert('Check phone')">
+<br><br>
+<button onclick="alert('Submitted')">Submit</button>
+<output id="msg"></output>
+</form>
+<br>
+<img src="event1.jpg"
+width="100"
+ondblclick="this.width='200'">
+<br><br>
+<video controls
+oncanplay="videoMsg.innerHTML='Video ready'">
+<source src="promo.mp4">
+</video>
+<p id="videoMsg"></p>
+<button onclick="
+localStorage.clear();
+sessionStorage.clear()">
+Clear Preferences
+</button>
+<br><br>
+<button onclick="find()">
+Find Nearby Events
+</button>
+<p id="loc"></p>
+<script>
+console.log("Debug");
+function find(){
+navigator.geolocation.getCurrentPosition(
+p=>loc.innerHTML=p.coords.latitude+","+p.coords.longitude,
+e=>alert(e.message),
+{
+enableHighAccuracy:true,
+timeout:5000
+}
+);
+}
+</script>
+<!-- Footer -->
+<footer id="contact">
+Community Portal
+</footer>
+</body>
+</html>

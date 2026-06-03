@@ -1,0 +1,18 @@
+*{
+margin:0;
+padding:0;
+}
+h2{
+color:green;
+}
+#mainHeader{
+background:blue;
+color:white;
+}
+.eventCard{
+border:1px solid black;
+padding:10px;
+}
+h3,p{
+color:gray;
+}

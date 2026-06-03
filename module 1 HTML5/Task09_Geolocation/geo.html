@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+<button onclick="find()">Find Nearby Events</button>
+<p id="loc"></p>
+<script>
+function find(){
+navigator.geolocation.getCurrentPosition(
+p=>loc.innerHTML=
+p.coords.latitude+","+p.coords.longitude,
+e=>alert(e.message),
+{
+enableHighAccuracy:true,
+timeout:5000
+}
+);
+}
+</script>
+</body>
+</html>

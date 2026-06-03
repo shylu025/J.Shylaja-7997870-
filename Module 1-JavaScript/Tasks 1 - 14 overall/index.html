@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Community Event Portal</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        .card{
+            border:1px solid black;
+            padding:10px;
+            margin:10px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Community Event Portal</h1>
+
+<!-- Task 7 -->
+<div id="events"></div>
+
+<!-- Task 8 -->
+<button onclick="register()">Register</button>
+
+<select onchange="filterCategory()">
+    <option>Music</option>
+    <option>Dance</option>
+</select>
+
+<input type="text"
+placeholder="Search Event"
+onkeydown="searchEvent()">
+
+<hr>
+
+<!-- Task 11 -->
+<form id="registerForm">
+
+    <input type="text"
+    name="name"
+    placeholder="Name">
+
+    <input type="email"
+    name="email"
+    placeholder="Email">
+
+    <select name="event">
+        <option>Music</option>
+        <option>Dance</option>
+    </select>
+
+    <button type="submit">
+        Submit
+    </button>
+
+</form>
+
+<p id="error"></p>
+
+<hr>
+
+<!-- Task 9 -->
+<p id="loading">Loading...</p>
+
+<hr>
+
+<!-- Task 12 -->
+<button onclick="sendData()">
+Send Registration
+</button>
+
+<p id="message"></p>
+
+<hr>
+
+<!-- Task 14 -->
+<button id="registerBtn">
+jQuery Demo
+</button>
+
+<div id="card" class="card">
+    Music Event Card
+</div>
+
+<script src="main.js"></script>
+
+</body>
+</html>

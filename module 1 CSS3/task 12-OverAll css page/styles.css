@@ -1,0 +1,138 @@
+/* Header styles */
+.header{
+    color: blue;
+    font-family: Arial;
+}
+/* CTA Button */
+.cta-button{
+    background-color: #007BFF;
+    color: white;
+    padding: 10px;
+}
+/* Universal Selector */
+*{
+    margin: 0;
+    padding: 0;
+}
+/* Element Selector */
+h2{
+    color: green;
+    background: linear-gradient(to right, blue, lightblue);
+    color: white;
+    padding: 10px;
+}
+/* ID Selector */
+#mainHeader{
+    background: blue;
+    color: white;
+    text-align: center;
+}
+/* Class Selector */
+.eventCard{
+    background: rgba(0,0,255,0.2);
+    border: 2px solid black;
+    padding: 20px;
+    margin: 20px;
+}
+/* Group Selector */
+h3,p{
+    color: gray;
+}
+/* Background */
+body{
+    background: #f0f0f0 url("C:\Users\Shailaja\Desktop\JavaFSe-Upskilling 2\module 1 CSS3\task 12-OverAll css page\image.png");
+    font-family: Arial, sans-serif;
+}
+/* Typography */
+.desc{
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    line-height: 1.8;
+    font-size: 18px;
+    font-style: italic;
+}
+/* Links */
+a:link{
+    color: blue;
+}
+a:hover{
+    color: red;
+}
+a:active{
+    color: green;
+}
+a:visited{
+    color: purple;
+}
+/* Navigation */
+.nav{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+/* Lists */
+ul{
+    list-style-type: square;
+    list-style-position: inside;
+}
+li{
+    padding: 5px;
+    margin: 5px;
+}
+
+/* Table */
+table{
+    border-collapse: collapse;
+    width: 60%;
+}
+th,td{
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+th{
+    background-color: lightblue;
+}
+tr:nth-child(even){
+    background-color: #f2f2f2;
+}
+/* Outline */
+.field:focus{
+    outline: 3px solid blue;
+}
+/* Visibility */
+.hidden{
+    visibility: hidden;
+}
+.none{
+    display: none;
+}
+/* Multi Column */
+
+.news{
+    column-count: 2;
+    column-gap: 30px;
+    column-rule: 1px solid gray;
+    margin-top: 20px;
+}
+/* Responsive Layout */
+.container{
+    width: 80%;
+}
+img{
+    width: 30vw;
+    height: 30vh;
+}
+@media (max-width:768px){
+    .nav{
+        flex-direction: column;
+    }
+    img{
+        width: 20vw;
+        height: 20vh;
+    }
+    p{
+        font-size: 4vw;
+    }
+}

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body onload="event.value=localStorage.getItem('type')">
+<select id="event"
+onchange="localStorage.setItem('type',this.value)">
+<option>Music</option>
+<option>Dance</option>
+</select>
+<br><br>
+<button onclick="
+localStorage.clear();
+sessionStorage.clear()">
+Clear Preferences</button>
+</body>
+</html>

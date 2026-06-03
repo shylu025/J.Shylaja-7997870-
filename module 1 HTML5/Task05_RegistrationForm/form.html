@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+form{
+border:1px solid black;
+padding:10px;
+width:300px;
+}
+</style>
+</head>
+<body>
+<form onsubmit="msg.value='Registered Successfully'">
+<input type="text"
+placeholder="Name"
+required autofocus>
+<br><br>
+<input type="email"
+placeholder="Email"
+required>
+<br><br>
+<input type="date"
+required>
+<br><br>
+<select>
+<option>Music</option>
+<option>Dance</option>
+</select>
+<br><br>
+<textarea
+placeholder="Message">
+</textarea>
+<br><br>
+<button>
+Submit
+</button>
+<output id="msg"></output>
+</form>
+</body>
+</html>
